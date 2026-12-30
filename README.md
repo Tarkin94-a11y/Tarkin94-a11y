@@ -8,11 +8,11 @@ I build Windows utilities for the hardware on my desk. Most of them started with
 
 I built **SSD Gentle Refresh** to find slow game archives without rewriting my entire library. Start with a read-only scan in the Wizard. In Pro, click a slow region on the benchmark chart to see which files overlap it on a matching NTFS scan map.
 
-[![SSD Gentle Refresh showing a benchmark dip and the matching textures.pak file](https://raw.githubusercontent.com/Tarkin94-a11y/ssd-gentle-refresh/main/assets/screenshots/v15.0.1/en/benchmark.png)](https://github.com/Tarkin94-a11y/ssd-gentle-refresh)
+[![SSD Gentle Refresh showing a benchmark dip and the matching textures.pak file](https://raw.githubusercontent.com/Tarkin94-a11y/ssd-gentle-refresh/main/assets/screenshots/v15.0.3/en/benchmark.png)](https://github.com/Tarkin94-a11y/ssd-gentle-refresh)
 
-*SSD Gentle Refresh v15.0.1 with simulated measurements. The two curves show how to compare runs.*
+*SSD Gentle Refresh v15.0.3 with simulated measurements. The two curves show how to compare runs.*
 
-[**Get the Windows app**](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/releases/latest) · [First scan](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/blob/main/docs/GUIDE_15_EN.md) · [Test results](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/blob/main/docs/TESTS_15_0_1.md) · [Czech documentation](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/blob/main/README_CS.md)
+[**Get the Windows app**](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/releases/latest) · [First scan](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/blob/main/docs/GUIDE_15_EN.md) · [Test results](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/blob/main/docs/TESTS_15_0_3.md) · [Czech documentation](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/blob/main/README_CS.md)
 
 ## More tools for my setup
 
