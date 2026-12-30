@@ -12,6 +12,8 @@ I built **SSD Gentle Refresh** to find slow game archives without rewriting my e
 
 *SSD Gentle Refresh v15.0.3 with simulated measurements. The two curves show how to compare runs.*
 
+[**Download the 47-second demo (MP4)**](https://raw.githubusercontent.com/Tarkin94-a11y/ssd-gentle-refresh/main/assets/videos/wizard-v15.0.3-en.mp4) · Simulated results · [Why older files can read slowly](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/blob/main/docs/GUIDE_15_EN.md#retention)
+
 [**Get the Windows app**](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/releases/latest) · [First scan](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/blob/main/docs/GUIDE_15_EN.md) · [Test results](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/blob/main/docs/TESTS_15_0_3.md) · [Czech documentation](https://github.com/Tarkin94-a11y/ssd-gentle-refresh/blob/main/README_CS.md)
 
 ## More tools for my setup
